@@ -9,10 +9,10 @@ If we do nothing for 12 months the customer engagement will start to decline and
 The user is currently forced to scroll through over 15,000 titles to find something that interests them.
 
 ## Problem hook
-We must solve the risk of losing customers to competitors by creating a more curated experience for each individual customer.
+Viewers can't find something they are interested in watching. They scroll, give up and leave for a DVD, YouTube or a competitor that tells them what's good. That puts both their sessions and their subscriptions at risk
 
 ## Value proposition
-For customers wanting a more curated experience, we will create way to provide options that target their interests because if not, we will continue to lose customers to our competitors.
+Giving the customer something to watch that interests them, in minutes. A few picks they can trust, chosen for their mood and interests, not just history.
 
 ## Cold-read self-review
-Yes, it is high-risk as we are starting to lose customers.  The misery is systemic based on the user engagement plateauing and increasing churn.
+The problem hook and value proposition does address the main issues. The misery is systemic based on the user engagement plateauing and increasing churn.
