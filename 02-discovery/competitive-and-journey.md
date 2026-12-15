@@ -1,15 +1,18 @@
 # Competitive Analysis & Journey Map (Module 2)
 
-> **Module 2 · Lab 2, ★ Deliverable 2.** Repo file `02-discovery/competitive-and-journey.md`, part of your submission.
-> Do the lab in the **Module 2 · Lab 2 Guide** (linked from the Module 2 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Competitive Analysis & Journey Map** slide of your Module 6 final deck. Builds on your `ai-synthesis.md` and your Module 1 `problem-hook.md`.
-
 ## Responses
-- **Role: who are you solving for?:** _(not filled in)_
-- **Goal: what is this user ultimately trying to achieve?:** _(not filled in)_
-- **Friction: the main barrier (moment of misery) stopping them:** _(not filled in)_
-- **External tools the user is forced to use:** _(not filled in)_
-- **The process: the 3 to 5 manual steps they take:** _(not filled in)_
-- **Core frustration: where the process feels most "broken":** _(not filled in)_
-- **The evidence: a quote or behavior from the research:** _(not filled in)_
-- **Your journey map: a shareable link or the map file you committed:** _(not filled in)_
+- **Role, who are you solving for? (the specific user segment or profile):** A long-time subscriber who opens the app most evenings to relax and doesn't want browsing to feel like work.
+- **Goal, what is this user ultimately trying to achieve?:** The user wants to quickly select a title from a narrowed down list geared towards interests and or mood.
+- **Friction, the main barrier (moment of misery) stopping them from succeeding:** Having to scroll through thousands of offerings to make a selection.
+- **External tools, the outside platforms or tools the user is forced to use:** User leaves app and plays a DVD.
+- **The process, the 3 to 5 manual steps the user takes to get the job done:** Open the app intending to watch something new.
+Scroll the home rows for about 20 minutes.
+Find "nothing I actually want" among 15,000 titles.
+Close the app without playing anything.
+Put on a DVD they already own.
+- **Core frustration, the exact moment the process feels most “broken”:** When the user can't find anything from scrolling.
+- **The evidence, a specific quote or behavior from the research that proves this:** UXR-01 · Priya, 34, heavy viewer (14 yrs)
+"I open the app, scroll for like twenty minutes, and close it without watching anything. There's 15,000 titles but nothing I actually want. I ended up going back to a DVD."
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://claude.ai/artifact/QpUEgxRdPXaCsuKUx5ZTnG
+
+[Future state journey Tonight's Picks.html](https://github.com/user-attachments/files/36394915/Future.state.journey.Tonight.s.Picks.html)
