@@ -1,33 +1,29 @@
 # Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md`, part of your submission.
-> Do the lab in the **Module 3 · Lab Guide** (linked from the Module 3 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
 ## Pre-work · Hypothesis check
-- **Role: who you are solving for (from Module 2):** _(not filled in)_
-- **Goal: what this user is ultimately trying to achieve:** _(not filled in)_
-- **Friction / moment of misery: the specific pain blocking their goal:** _(not filled in)_
-- **Current workaround: the external tool or manual process they rely on (Module 2):** _(not filled in)_
-- **Problem hook: your one-sentence framing of the business crisis (Module 1):** _(not filled in)_
-- **Value proposition: the outcome your initiative promised to deliver (Module 1):** _(not filled in)_
+- **Role , who you are solving for (from M2):** A long-time subscriber who opens the app most evenings to relax and doesn't want browsing to feel like work.
+- **Goal , what this user is ultimately trying to achieve:** The user wants to quickly select a title from a narrowed down list geared towards interests and or mood.
+- **Friction / moment of misery , the specific pain blocking their goal:** Having to scroll through thousands of offerings to make a selection.
+- **Current workaround , the external tool or manual process they rely on (M2):** User leaves app and plays a DVD.
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** Viewers can't find something they are interested in watching. They scroll, give up and leave for a DVD, YouTube or a competitor that tells them what's good. That puts both their sessions and their subscriptions at risk
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** _(not filled in)_
 
 ## Read your data snapshots
-- **Funnel data: does it confirm your Module 2 friction point?:** _(not filled in)_
-- **Retention patterns: do they match the workaround your persona used?:** _(not filled in)_
-- **LTV gap and content mix: do they confirm the moment of misery your persona described?:** _(not filled in)_
-- **Tool adoption: does low adoption confirm your persona is burdened by tools they do not use?:** _(not filled in)_
-- **Workflow data: does it match the manual process you documented in Module 2?:** _(not filled in)_
-- **CSAT heatmap: which cell maps most directly to your persona's friction?:** _(not filled in)_
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** The data confirms the friction point as both the sessions reaching 30+ minutes has declined by 8 pts and at the same time the Content searched and then played has declined 7 pts.  This tells me the user is getting tired of searching and dropping off to use another service or watch a DVD instead.
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** The retention patterns do align with the workaround the persona used to find content.  The data shows that the retention percentage was dropping each month with the full library but then once the Spotlight is introduced the retention starts to grow reaching new highs.
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** Yes.  The much lower LTV for Wanderers demonstrates that they use the service less each month and drop off at a higher rate.  They make up 41% of the base but have a much lower LTV and sessions per week and then once the Spotlight is exposed, their churn improves by 22 pts.
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** _(not filled in)_
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** _(not filled in)_
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** _(not filled in)_
 
 ## Step 3 · Craft your hypothesis
-- **Qualitative evidence (Module 2): the specific friction for your persona:** _(not filled in)_
-- **Quantitative evidence (Module 3): the metric or data point that confirms the pain, with the number:** _(not filled in)_
-- **Persona: role, goal and the friction you confirmed:** _(not filled in)_
-- **Problem you are solving: one sentence on the friction this initiative removes:** _(not filled in)_
-- **Strategic outcome: the behavior change you expect, and how it maps to retention, revenue or churn:** _(not filled in)_
-- **Primary success metric: the leading indicator that tells you the gap is closing:** _(not filled in)_
-- **Guardrail metric: the metric that must not drop:** _(not filled in)_
-- **Decision window: how much time or data before you scale, pivot or kill:** _(not filled in)_
-- **Your full hypothesis sentence: name the metric, the persona and the outcome:** _(not filled in)_
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** The user is currently forced to scroll through over 15,000 titles to find something that interests them.
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** The sessions reaching 30+ minutes has dropped by 8 points.
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** A long-time subscriber who opens the app most evenings to relax and doesn't want browsing to feel like work. The user wants to quickly select a title from a narrowed down list geared towards interests and or mood. Friction happens when by the user having to scroll through thousands of offerings to make a selection.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** The initiative removes the friction of having to scroll through thousands of offerings to find something to watch.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** By removing the friction point, the user will find it faster and easier to find an offering they want to watch, thus improving retention by not leaving the service for a competitor without that same friction, improving LTR by having the customer continue to use the service and on a more regular basis, and reduce churn by the customer not leaving altogether for a different service.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** The primary success metric is the retention rate increasing month over month.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** The guardrail metric is the churn rate.  The churn rate should not start increasing after the new feature.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** After 3 months of post release data, the minimum retention rate should have increased each month to M1 = 73%, M2 = 61%, M3 = 49%.
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Users must scroll through thousands of titles to find something that interests them and are leaving the service in frustration, as evidenced by the sessions reaching 30+ minutes dropping 8 points in 6 months, and the retention rate dropping from M0 = 100% to M6 = 16%.  I believe that by highlighting a narrow list of titles that targets their interests or mood, the person that signs on in the evenings to watch an offering and relax without spending too much time scrolling through titles to find something of interest will stay engaged as measured by an increase in retention rate of 10% in each M1, M2, and M3 and an increase in sessions reaching 30+ minutes by 5 points. I will protect the churn rate and will make a go/no-go decision after 3 months of data.
+
