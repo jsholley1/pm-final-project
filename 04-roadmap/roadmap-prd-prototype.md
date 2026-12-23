@@ -17,4 +17,4 @@
 ## Generate your interactive roadmap
 - **My “Now” lane (this sprint), the 2 to 3 quick wins I’ll build first:** A1 - Spotlight Curated Rail and then A9- Advanced Filter Engine
 - **What I cut, and the “no” I’m protecting the scope from:** A2, A4, A7, A8, A10.  I am protecting the scope from time sinkers and items that could potentially cause the churn to increase.
-- **Prototype/roadmap screenshot link (paste into your deliverables):** file:///C:/Users/jshol/Downloads/StreamLine-Spotlight-Roadmap-v2%20(1).html
+- **Prototype/roadmap screenshot link (paste into your deliverables):** https://claude.ai/artifact/Lpqm4Haa3yTkVSqfnLAvsi
