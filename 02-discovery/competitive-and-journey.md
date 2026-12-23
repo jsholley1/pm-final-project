@@ -1,7 +1,7 @@
 # Competitive Analysis & Journey Map (Module 2)
 
 ## Responses
-- **Role, who are you solving for? (the specific user segment or profile):** A long-time subscriber who opens the app most evenings to relax and doesn't want browsing to feel like work.
+- **Role, who are you solving for? (the specific user segment or profile):** A subscriber who opens the app to watch a title and doesn't want browsing to feel like work.
 - **Goal, what is this user ultimately trying to achieve?:** The user wants to quickly select a title from a narrowed down list geared towards interests and or mood.
 - **Friction, the main barrier (moment of misery) stopping them from succeeding:** Having to scroll through thousands of offerings to make a selection.
 - **External tools, the outside platforms or tools the user is forced to use:** User leaves app and plays a DVD.
