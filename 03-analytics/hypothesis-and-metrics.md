@@ -1,7 +1,7 @@
 # Hypothesis & Success Metrics (Module 3)
 
 ## Pre-work · Hypothesis check
-- **Role , who you are solving for (from M2):** A long-time subscriber who opens the app most evenings to relax and doesn't want browsing to feel like work.
+- **Role , who you are solving for (from M2):** A subscriber who opens the app to watch a title and doesn't want browsing to feel like work.
 - **Goal , what this user is ultimately trying to achieve:** The user wants to quickly select a title from a narrowed down list geared towards interests and or mood.
 - **Friction / moment of misery , the specific pain blocking their goal:** Having to scroll through thousands of offerings to make a selection.
 - **Current workaround , the external tool or manual process they rely on (M2):** User leaves app and plays a DVD.
