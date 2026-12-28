@@ -1,17 +1,18 @@
 # PRD & Prototype Sprint (Module 4)
 
-> **Module 4 · Lab 2.** Repo file `04-roadmap/prd-and-prototype.md`, part of your submission.
-> Do the lab in the **Module 4 · Lab 2 Guide** (linked from the Module 4 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It deepens the top feature from your `roadmap-prd-prototype.md`.
-
 ## Pick & scope with MoSCoW
-- **The "Now" feature you are scoping (name and one-line core description):** _(not filled in)_
-- **Your finalized Must-Haves (after overriding the AI):** _(not filled in)_
-- **What you demoted from Must to Should or Won't, and why:** _(not filled in)_
+- **The “Now” feature I’m scoping (name + one-line core description):** Spotlight Curated Rail
+- **My finalized Must-Haves (after overriding the AI):** One rail near the top of the home screen. About 8 to 12 titles in the first or second row, so the short list appears before any scrolling starts.
+A hand-picked list the team can change without an app release. A config file or simple admin setting is enough. It bypasses the algorithm, so it's just editorial order.
+Select a title and go to playback. One step from the rail to the title page or play, with remote and keyboard navigation working on TV and web.
+Only titles the viewer can watch. Filter by region and plan, and drop expired titles automatically. A rail that shows unplayable titles fails the persona outright.
+Respect profile maturity settings. Kids and restricted profiles never see unsuitable titles.
+Hide the rail if the list is empty or fails to load. An empty rail is added clutter.
+- **What I demoted from Must → Should/Won’t, and why:** None
 
 ## Generate your Simplified PRD
-- **One thing your PRD makes explicit that a vague brief would have missed:** _(not filled in)_
+- **One thing my PRD makes explicit that a vague brief would have missed:** Every title on the rail must be playable and appropriate, or the rail can't be trusted.
 
 ## Prompt-to-prototype sprint
-- **Where the prototype revealed a gap in your PRD logic (what you updated):** _(not filled in)_
-- **Your prototype, as a link or a screenshot:** _(not filled in)_
+- **Where did the prototype reveal a gap in my PRD logic? (what I had to update):** I didn't see any gaps
+- **My prototype, as a link or a screenshot (publish or share from your tool; in Lovable that is Share → Share Preview, in Bolt Publish → Web. No share URL? Screenshot the working flow):** https://lovable.dev/preview/10L3mEjIpAxFH7TxqWc3ksColpluqwUb
