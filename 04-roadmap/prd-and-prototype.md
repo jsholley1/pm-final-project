@@ -1,7 +1,7 @@
 # PRD & Prototype Sprint (Module 4)
 
 ## Pick & scope with MoSCoW
-- **The “Now” feature I’m scoping (name + one-line core description):** Spotlight Curated Rail
+- **The “Now” feature I’m scoping (name + one-line core description):** Spotlight Curated Rail - One rail near the top of the home screen. About 8 to 12 titles in the first or second row, so the short list appears before any scrolling starts.
 - **My finalized Must-Haves (after overriding the AI):** One rail near the top of the home screen. About 8 to 12 titles in the first or second row, so the short list appears before any scrolling starts.
 A hand-picked list the team can change without an app release. A config file or simple admin setting is enough. It bypasses the algorithm, so it's just editorial order.
 Select a title and go to playback. One step from the rail to the title page or play, with remote and keyboard navigation working on TV and web.
