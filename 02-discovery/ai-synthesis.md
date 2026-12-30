@@ -1,4 +1,3 @@
-# AI Synthesis, Product Health & Insights Summary (Module 2)
 
 # AI Synthesis, Product Health & Insights Summary (Module 2)
 
