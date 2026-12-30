@@ -13,4 +13,4 @@ Put on a DVD they already own.
 - **Core frustration, the exact moment the process feels most “broken”:** When the user can't find anything from scrolling.
 - **The evidence, a specific quote or behavior from the research that proves this:** UXR-01 · Priya, 34, heavy viewer (14 yrs)
 "I open the app, scroll for like twenty minutes, and close it without watching anything. There's 15,000 titles but nothing I actually want. I ended up going back to a DVD."
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** [https://claude.ai/artifact/QpUEgxRdPXaCsuKUx5ZTnG](https://claude.ai/artifact/QpUEgxRdPXaCsuKUx5ZTnG#page-dcb81aee8d83)
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://claude.ai/artifact/Xn1uKLCfbSjLNdYi2NYdEs#play-15dd8cd198dd
