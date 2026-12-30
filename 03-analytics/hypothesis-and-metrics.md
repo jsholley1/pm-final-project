@@ -27,3 +27,4 @@
 - **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** 1 month of data to make decision to scale, pivot, or kill.  Minimum gain of 3 pts to proceed.
 - **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Users must scroll through thousands of titles to find something that interests them and are leaving the service in frustration, as evidenced by the sessions reaching 30+ minutes dropping 8 points in 6 months. I believe that by highlighting a narrow list of titles that targets their interests or mood, a subscriber who opens the app to watch a title and doesn't want browsing to feel like work, will stay engaged as measured by a 3% change in sessions of 30+ minutes. I will protect the sessions per week and will make a go/no-go decision after 1 month.
 
+
